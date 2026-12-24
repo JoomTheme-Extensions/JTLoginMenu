@@ -1,1 +1,22 @@
-
+<?xml version="1.0" encoding="utf-8"?>
+<updates>
+  <update>
+    <name>JT Login Menu</name>
+    <description>JT Login Menu 3.0.0 for Joomla 6.2.2 and later in the Joomla 6 series.</description>
+    <element>mod_jtloginmenu</element>
+    <type>module</type>
+    <client>site</client>
+    <version>3.0.0</version>
+    <infourl title="Release notes">https://github.com/JoomTheme-Extensions/JTLoginMenu/releases/tag/v3.0.0</infourl>
+    <changelogurl>https://raw.githubusercontent.com/JoomTheme-Extensions/JTLoginMenu/main/updates/changelog.xml</changelogurl>
+    <downloads>
+      <downloadurl type="full" format="zip">https://github.com/JoomTheme-Extensions/JTLoginMenu/releases/download/v3.0.0/mod_jtloginmenu-3.0.0.zip</downloadurl>
+    </downloads>
+    <sha256>497600dd88a1e62779bc398c6df2ee3f9db67dcaec17446b02f174d3b1f3360d</sha256>
+    <tags><tag>stable</tag></tags>
+    <maintainer>JoomTheme Extensions</maintainer>
+    <maintainerurl>https://github.com/JoomTheme-Extensions</maintainerurl>
+    <targetplatform name="joomla" version="6\.(?:2\.(?:[2-9]|[1-9][0-9]+)|(?:[3-9]|[1-9][0-9]+)\.[0-9]+)(?:$|-)"/>
+    <php_minimum>8.3.0</php_minimum>
+  </update>
+</updates>

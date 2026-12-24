@@ -1,1 +1,26 @@
-
+<?xml version="1.0" encoding="utf-8"?>
+<changelogs>
+  <changelog>
+    <element>mod_jtloginmenu</element>
+    <type>module</type>
+    <version>3.0.0</version>
+    <addition>
+      <item>Choose an icon, a text label or both for the guest button.</item>
+      <item>Show additional sign-in buttons from enabled Joomla authentication plugins.</item>
+      <item>Choose which recovery links and account labels appear.</item>
+    </addition>
+    <change>
+      <item>Use one Joomla login form for the centered modal and the offcanvas panel.</item>
+      <item>Move updates to GitHub while preserving module assignments, appearance settings and custom links.</item>
+    </change>
+    <fix>
+      <item>Match the Atum layout selector to other fields and exclude partial layouts.</item>
+    </fix>
+    <remove>
+      <item>Remove commercial activation and locally stored license credentials.</item>
+    </remove>
+    <note>
+      <item>Requires Joomla 6.2.2 or later in the 6.x series and PHP 8.3 or later. Back up your site before upgrading.</item>
+    </note>
+  </changelog>
+</changelogs>
